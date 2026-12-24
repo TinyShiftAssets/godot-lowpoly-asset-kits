@@ -6,6 +6,22 @@ Low-poly 3D asset packs (Blender, GLB/FBX, Godot scenes) and playable Godot 4 te
 
 ![Factory Line scene](images/Factory_Line_escena_real_portada.png)
 
+
+## ❄️ itch.io Winter Sale: up to 40% off until Jan 5, 2027
+
+37 Tiny Shift kits are 30–40% off until **January 5, 2027, 10:00 PT**. Themed sale pages:
+
+- All discounted kits: https://itch.io/game-assets/on-sale/by-shapita
+- Supermarket Builder (3 Godot 4 kits): https://itch.io/s/234324/supermarket-builder-3-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Build a Card Shop (2 Godot 4 kits): https://itch.io/s/234323/build-a-card-shop-2-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Server Room Rescue (3 Godot 4 kits): https://itch.io/s/234322/server-room-rescue-3-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Action, Parkour & Spell FX (3 Godot 4 kits): https://itch.io/s/234327/action-parkour-spell-fx-3-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Warehouse & Freight (4 Godot 4 kits): https://itch.io/s/234337/warehouse-freight-4-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Escape Room Workshop (4 Godot 4 kits): https://itch.io/s/234326/escape-room-workshop-4-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Coffee, Cakes & Ice Cream (4 Godot 4 kits): https://itch.io/s/234325/coffee-cakes-ice-cream-4-godot-4-kits-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Factory Floor & Loading Dock (9 packs): https://itch.io/s/234339/factory-floor-loading-dock-9-packs-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+- Cozy Greenhouse & Flower Shop (6 packs): https://itch.io/s/234340/cozy-greenhouse-flower-shop-6-packs-winter-sale?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=readme_sale
+
 ## Free samples (start here)
 
 | Free sample | What you get | Link |
@@ -35,6 +51,7 @@ Low-poly 3D asset packs (Blender, GLB/FBX, Godot scenes) and playable Godot 4 te
 - **Pharmacy & Clinic** — retail/clinic kit — https://shapita.itch.io/pharmacy-clinic-kit-3d
 - **Checkout Counter 3D** — Godot 4 add-on: reusable 3D barcode scanner (direction/distance/visibility checks), cash drawer with configurable denominations and change, simulated card terminal, voids, itemized receipts; bring your own GLB products. Free browser demo. Tested on Windows with Godot 4.6.3 and 4.7.2; payments are simulated. English and Spanish; code and docs AI-assisted. US$7.99 — https://shapita.itch.io/checkout-counter-3d?utm_source=github&utm_medium=referral&utm_campaign=catalog&utm_content=checkout_counter
 
+- **Coffee Shop Simulator Kit 1.1** — first-person café template for Godot 4: take orders, pull the espresso shot, steam the milk, serve the right cup; 9 drinks, 10 extras, order tickets, star ratings, tips and daily unlocks. Cafe Setup dock, drinks/cups/ingredients as editable resources and a setup validator. Godot addon, station prefabs, 3D models, demo café, EN/ES guides; personal and commercial use. Free desktop browser preview (previous release). Tested with Godot 4.6.3 on Windows; code and docs AI-assisted. US$14.99 (Winter Sale US$8.99 until Jan 5) — https://shapita.itch.io/coffee-shop-simulator-kit?utm_source=github&utm_medium=referral&utm_campaign=winter_sale_2026&utm_content=coffee_shop_sim
 ![Shop Sim Core checkout](images/Shop Sim Core caja gameplay.gif)
 
 ## Simulators and progression
